@@ -1,0 +1,221 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  background: #f4f6f9;
+  color: #2c3e50;
+  display: flex;
+}
+
+
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #1e272e, #2f3640);
+  color: white;
+  padding: 25px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-size: 1.5em;
+  margin-bottom: 30px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 12px;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #ecf0f1;
+  padding: 12px 16px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateX(5px);
+}
+
+.sidebar .logout {
+  margin-top: auto;
+  background: rgba(231, 76, 60, 0.15);
+  color: #ff6b6b;
+  font-weight: 600;
+}
+
+.sidebar .logout:hover {
+  background: rgba(231, 76, 60, 0.3);
+}
+
+
+.main-content {
+  flex: 1;
+  padding: 35px;
+}
+
+
+header {
+  background: white;
+  padding: 22px 25px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.6em;
+  font-weight: 600;
+}
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+  color: #7f8c8d;
+}
+
+.card p {
+  font-size: 2em;
+  font-weight: 700;
+  color: #27ae60;
+}
+
+
+table {
+  width: 100%;
+  margin-top: 25px;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+table th {
+  background: #2c3e50;
+  color: white;
+  padding: 14px 18px;
+  font-weight: 600;
+  text-align: left;
+}
+
+table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid #eee;
+}
+
+table tr:nth-child(even) {
+  background: #f9fbfc;
+}
+
+table tr:hover {
+  background: #eef3f7;
+}
+
+
+button,
+.btn {
+  background: #2c3e50;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+button:hover,
+.btn:hover {
+  background: #1e272e;
+  transform: translateY(-2px);
+}
+
+
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px;
+  }
+
+  .sidebar h2 {
+    display: none;
+  }
+
+  .sidebar ul {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    justify-content: space-around;
+  }
+
+  .sidebar a {
+    padding: 8px 12px;
+    font-size: 0.9em;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
